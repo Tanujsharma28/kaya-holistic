@@ -109,7 +109,6 @@ function clientEmail({ b, service, formattedDate, isOnline, link }) {
   </table>
 </td></tr>
 <tr><td style="padding:20px 36px 8px">${online}</td></tr>
-<tr><td style="padding:20px 36px 8px">${online}</td></tr>
 <tr><td style="padding:12px 36px 8px">${staffEmailBlock(b.staff)}</td></tr>
 ${isOnline ? `<tr><td style="padding:12px 36px 8px;text-align:center">
   <p style="margin:0 0 12px;font-size:14px;color:#5c4f41;line-height:1.6">One more step: tell Puja about your skin (2 minutes) so she can prepare for your session.</p>
